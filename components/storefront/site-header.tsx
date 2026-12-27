@@ -29,17 +29,17 @@ export function SiteHeader() {
           <Link className="header-account" href="/account" aria-label="My account"><UserRound size={17} aria-hidden="true" /><span>Account</span></Link>
           <Link className="header-cart" href="/cart" aria-label="Shopping cart"><ShoppingBag size={17} aria-hidden="true" /><span>Cart</span></Link>
           <Link className="header-cta" href="/custom-furniture">Let’s talk <ArrowUpRight size={15} aria-hidden="true" /></Link>
+          <details className="mobile-nav">
+            <summary aria-label="Open navigation"><Menu size={22} aria-hidden="true" /></summary>
+            <nav aria-label="Mobile navigation">
+              <Brand />
+              {navigation.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}
+              <Link href="/cart">Shopping cart</Link>
+              <Link href="/account">My account</Link>
+              <Link className="mobile-nav-cta" href="/custom-furniture">Let’s talk <ArrowUpRight size={15} aria-hidden="true" /></Link>
+            </nav>
+          </details>
         </div>
-        <details className="mobile-nav">
-          <summary aria-label="Open navigation"><Menu size={22} aria-hidden="true" /></summary>
-          <nav aria-label="Mobile navigation">
-            <Brand />
-            {navigation.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}
-            <Link href="/cart">Shopping cart</Link>
-            <Link href="/account">My account</Link>
-            <Link className="mobile-nav-cta" href="/custom-furniture">Let’s talk <ArrowUpRight size={15} aria-hidden="true" /></Link>
-          </nav>
-        </details>
       </div>
     </header>
   );

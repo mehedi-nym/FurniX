@@ -147,7 +147,7 @@ export default function Home() {
           <div className="hero-art-wrap">
             <div className="hero-art-note"><span className="note-dot" />A little more you, in every room</div>
             <LivingRoomIllustration titleId="hero-living-room-title" />
-            <div className="hero-art-caption"><span>01 / 03</span><span>Living, considered</span></div>
+            <div className="hero-art-caption"><span>Furni X studio</span><span>Living, considered</span></div>
           </div>
           <div className="hero-index" aria-hidden="true">F—X&nbsp; / &nbsp;HOME</div>
         </section>

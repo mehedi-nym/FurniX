@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Armchair, Search } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Armchair, Search } from "lucide-react";
 import { SiteFooter } from "@/components/storefront/site-footer";
 import { SiteHeader } from "@/components/storefront/site-header";
 import { getCatalogProducts, getCategories } from "@/lib/catalog/queries";
@@ -66,6 +66,7 @@ export default async function ProductsPage({ searchParams }: PageProps) {
                     <span className="product-image-placeholder" aria-hidden="true"><Armchair size={53} strokeWidth={1} /></span>
                   )}
                   {product.is_featured && <span className="product-ribbon">Featured</span>}
+                  <span className="product-card-arrow" aria-hidden="true"><ArrowUpRight size={19} /></span>
                 </Link>
                 <div className="product-card-info">
                   <div>
